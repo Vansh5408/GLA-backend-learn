@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin:0px;
+        padding:0px;
+    }
+    body{
+        height:100vh;
+        width:100%;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+    button{
+        background-color:yellow;
+        margin:30px;
+        padding:30px;
+        border-radius:10px
+
+    }
+    button:hover{
+        background-color:green;
+        transition:0.5s;
+    }
+    @media(max-width:600px){
+        button{
+            background-color: aqua;
+            font-size: 10px;
+            margin: 10px;
+            padding: 10px;
+        }
+    }
+</style>
+<body>
+        <button><h1>Click Me</h1></button>
+</body>
+</html>

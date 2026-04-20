@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chess by grid</title>
+    <style>
+        body {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column; /* stack heading above the board */
+            justify-content: center;
+            align-items: center;
+            background-color: beige;
+        }
+
+        h1 {
+            margin-bottom: 20px; /* space between heading and board */
+            text-transform: capitalize;
+        }
+
+        .container {
+            height: 450px;
+            width: 450px;
+            display: grid;
+            grid-template-rows: repeat(8, 1fr);
+            grid-template-columns: repeat(8, 1fr);
+            border: 3px solid black;
+        }
+
+        .box {
+            background-color: white;
+        }
+
+        .box1 {
+            background-color: black;
+        }
+        @media(max-width:600px){
+            .container{
+                height:200px;
+                width:200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>chess board</h1>
+
+    <div class="container">
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="box"></div>
+        <div class="box1"></div>
+    </div>
+    <label for="chess-input">Enter text</label>
+    <input id="chess-input" name="chess-input" type="text" title="Enter text" placeholder="Enter text">
+</body>
+</html>
